@@ -40,7 +40,7 @@ Every commit author must sign. If a commit uses an email address that is not lin
 
 ## Signature records
 
-Signatures are stored in [`.cla/`](.cla/), one directory per CLA version. The bot creates and updates these files. **Do not edit them by hand**, except as a maintainer recording a signature collected outside a pull request.
+Signatures are stored in [`cla-signatures/`](cla-signatures/), one directory per CLA version. The bot creates and updates these files. **Do not edit them by hand**, except as a maintainer recording a signature collected outside a pull request.
 
 Each record contains your GitHub username and account ID, the pull request number and the time you signed. Section 11 of the CLA explains how this data is used.
 
@@ -48,7 +48,7 @@ Each record contains your GitHub username and account ID, the pull request numbe
 
 | Version | Effective | Signatures |
 | --- | --- | --- |
-| 1.0 | 2026-12-11 | `.cla/v1.0/cla.json` |
+| 1.0 | 2026-12-11 | `cla-signatures/v1.0/signatures.json` |
 
 The terms of a published version are never changed. SensePlex publishes changes to the terms as a new version, and contributors sign the new version before their next contribution.
 
